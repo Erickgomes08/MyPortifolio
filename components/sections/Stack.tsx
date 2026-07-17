@@ -9,7 +9,7 @@ export function Stack() {
   return (
     <section id="stack" className="py-28 md:py-36">
       <Container>
-        <SectionHeading index="04" label="Stack" title="Ferramentas de trabalho" />
+        <SectionHeading index="05" label="Stack" title="Ferramentas de trabalho" />
 
         <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {stackCategories.map((category, i) => (

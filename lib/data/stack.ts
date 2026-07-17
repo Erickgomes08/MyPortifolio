@@ -55,7 +55,7 @@ export const stackCategories: StackCategory[] = [
     title: "Design",
     items: [
       { name: "Figma", icon: SiFigma },
-      { name: "Photoshop", icon: ImageIcon },
+      { name: "Affinity Designer", icon: ImageIcon },
       { name: "Identidade Visual", icon: Palette },
       { name: "Posters Editoriais", icon: Layout },
     ],

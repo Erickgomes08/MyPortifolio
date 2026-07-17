@@ -4,6 +4,7 @@ import { Design } from "@/components/sections/Design";
 import { Hero } from "@/components/sections/Hero";
 import { Projects } from "@/components/sections/Projects";
 import { Stack } from "@/components/sections/Stack";
+import { Tiers } from "@/components/sections/Tiers";
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <About />
       <Projects />
       <Design />
+      <Tiers />
       <Stack />
       <Contact />
     </main>

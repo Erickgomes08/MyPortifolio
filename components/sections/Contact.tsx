@@ -1,15 +1,17 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Mail, Send } from "lucide-react";
-import { SiGithub } from "react-icons/si";
+import { Send } from "lucide-react";
+import { SiGithub, SiWhatsapp } from "react-icons/si";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { site } from "@/lib/data/site";
 
+const whatsappHref = `https://wa.me/${site.whatsapp.number}`;
+
 const links = [
-  { label: "Email", value: site.email, href: `mailto:${site.email}`, icon: Mail },
+  { label: "WhatsApp", value: site.whatsapp.label, href: whatsappHref, icon: SiWhatsapp },
   { label: "GitHub", value: site.github.label, href: site.github.url, icon: SiGithub },
 ];
 
@@ -18,7 +20,7 @@ export function Contact() {
     <section id="contato" className="py-28 md:py-36">
       <Container>
         <SectionHeading
-          index="05"
+          index="06"
           label="Contato"
           title="Vamos conversar"
           align="center"
@@ -50,7 +52,7 @@ export function Contact() {
             ))}
           </div>
 
-          <Button href={`mailto:${site.email}`}>
+          <Button href={whatsappHref}>
             Enviar mensagem
             <Send size={14} />
           </Button>
